@@ -102,3 +102,5 @@ All file creation and code generation is restricted to the `output/` folder to p
 3. LLaMA generates the Python code
 4. File saved to `output/code_20260415_010500.py`
 5. UI displays the transcription, intent, and generated code
+
+VIDEO DEMO: https://drive.google.com/file/d/12qi-p2e559K8AxOQ8wM-c7dIut3O6Vsf/view?usp=drivesdk
